@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #121212;
+            color: #ffffff;
+            font-family: 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .profile-container {
+            width: 90%;
+            max-width: 650px;
+            background-color: #1e1e1e;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            border: 1px solid #333;
+        }
+
+        .profile-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid #444;
+        }
+
+        .profile-photo-placeholder {
+            width: 120px;
+            height: 120px;
+            background-color: #333;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-right: 30px;
+            color: #777;
+            font-size: 1rem;
+            font-weight: bold;
+            border: 2px solid #555;
+            box-sizing: border-box;
+            flex-shrink: 0;
+        }
+
+        h1 {
+            font-size: 2.8rem;
+            margin-top: 0;
+            margin-bottom: 5px;
+            font-weight: 800;
+            letter-spacing: -1px;
+            color: #ffffff;
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            color: #aaaaaa;
+            margin: 0;
+            font-weight: 400;
+        }
+
+        h2 {
+            font-size: 1.4rem;
+            margin-top: 40px;
+            margin-bottom: 15px;
+            font-weight: 600;
+            color: #e0e0e0;
+            border-bottom: 1px solid #444;
+            padding-bottom: 5px;
+        }
+
+        p, li {
+            font-size: 1rem;
+            line-height: 1.7;
+            color: #cccccc;
+            margin: 0 0 12px 0;
+        }
+
+        ul {
+            padding-left: 20px;
+            margin: 0;
+        }
+
+        a {
+            color: #3498db;
+            text-decoration: none;
+            transition: color 0.2s ease;
+        }
+
+        a:hover {
+            color: #5dade2;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="profile-container">
+        <div class="profile-header">
+            <div class="profile-photo-placeholder">
+            </div>
+
+            <div>
+                <h1>김현민</h1>
+                <p class="subtitle">유한대학교 게임콘텐츠전공</p>
+            </div>
+        </div>
+        
+        <p>안녕하세요. 몰입감 넘치는 게임 경험을 만들어가고 싶은 예비 게임 개발자입니다.</p>
+
+        <h2>INFO</h2>
+        <ul>
+            <li><strong>Name:</strong> 김현민</li>
+            <li><strong>School:</strong> 유한대학교</li>
+            <li><strong>Email:</strong> Hyeonmin6671@gmail.com</li>
+        </ul>
+
+        <h2>SKILLS</h2>
+        <p>C#, Unity, Python, GitHub</p>
+
+        <h2>LINKS</h2>
+        <ul>
+            <li><a href="https://github.com/" target="_blank">GitHub Profile</a></li>
+            <li><a href="https://google.com" target="_blank">Portfolio Blog</a></li>
+        </ul>
+    </div>
+
+</body>
+</html>
